@@ -1,10 +1,9 @@
 <h1 align="center">Hi 👋, I'm Roshan Raundal</h1>
 <h3 align="center">AI/ML Engineer | GenAI & LLM Systems | RAG Pipelines | Python & FastAPI</h3>
 
-I'm a Computer Science graduate focused on building applied AI systems — LLM-powered backends, RAG pipelines, and ML models that solve real problems, not just demos. My work spans agricultural price prediction, explainable AI, CV-based access control, and RAG-based commit analysis. I care about scalable, well-architected systems over flashy prototypes.
+I'm a Computer Science graduate who enjoys building applied AI systems — LLM-powered backends, RAG pipelines, and ML models that solve real problems rather than just demos. What I enjoy most is the process of taking a model from idea to a working, scalable system: designing the pipeline, wiring up retrieval and reasoning, and getting the architecture right rather than just the output.
 
-- 🔭 Currently building **Gistly** — an AI commit-analysis backend using FastAPI, LangChain, and RAG
-- 🌱 Also shipped **ExplirL**, an open-source explainable-AI library published on PyPI
+- 🔭 I've built AI commit-analysis backends, explainable-AI tooling, and RAG-based systems
 - 👯 Looking to collaborate on **GenAI, RAG, and applied ML projects**
 - 📫 Reach me at **rdraundal15@gmail.com**
 
